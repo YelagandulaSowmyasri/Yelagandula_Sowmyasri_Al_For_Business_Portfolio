@@ -76,7 +76,7 @@ Practical experience with text preprocessing, tokenization, stopword removal, te
 
 **Google Drive Portfolio:** 
 
-[View All Projects on Google Drive](PASTE_YOUR_PUBLIC_GOOGLE_DRIVE_FOLDER_LINK_HERE)
+[View All Projects on Google Drive](https://docs.google.com/presentation/d/17AiObeYTgcnJ-I5VVAQrWzxVTW5-dE5-hLkN1fdO0h0/edit?usp=drive_link)
 
 ---
 
